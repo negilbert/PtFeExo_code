@@ -1,0 +1,477 @@
+﻿Filter,Sample_name,Iron,Row_from_Original Data,Category,Pt or bacteria,spot # iD or ROI ID,Nnet,Cnet,shape
+48,PTEN L C LAB  R3,low,Row_1,Bacterial ROI data,bacteria_attached,Attac Fila ROI 2,27.35209693,1.362034495,low_bacteria_attached
+47,PTEN L C LAB  R2,low,Row_2,Bacterial ROI data,bacteria_attached,Attac ROI 16,18.28829554,1.472174858,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_3,Bacterial ROI data,bacteria_attached,Attac ROI 2,24.58790507,0.809207992,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_4,Bacterial ROI data,bacteria_attached,Attac ROI 4,31.44322311,2.10442793,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_5,Bacterial ROI data,bacteria_attached,Attac ROI 5,28.20699397,1.460668745,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_6,Bacterial ROI data,bacteria_attached,Attac ROI 6,28.11408278,1.671974443,low_bacteria_attached
+47,PTEN L C LAB  R2,low,Row_7,Bacterial ROI data,bacteria_attached,Attac ROI 7,29.09911945,0.643124169,low_bacteria_attached
+47,PTEN L C LAB  R2,low,Row_8,Bacterial ROI data,bacteria_attached,attac ROI 7,15.47832525,1.163756961,low_bacteria_attached
+47,PTEN L C LAB  R2,low,Row_9,Bacterial ROI data,bacteria_attached,Attac ROI 8,19.03749093,0.577332502,low_bacteria_attached
+45,PTEN L B LAB  R3,low,Row_10,Bacterial ROI data,bacteria_attached,Attac ROI 8,17.71699605,0.999373619,low_bacteria_attached
+47,PTEN L C LAB  R2,low,Row_11,Bacterial ROI data,bacteria_attached,Attac ROI 9,3.759708568,1.002534688,low_bacteria_attached
+47,PTEN L C LAB  R2,low,Row_12,Bacterial ROI data,bacteria_attached,Attac ROI 9,21.75004609,1.478251866,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_14,Bacterial ROI data,bacteria_attached,attac to Fila ROI 11,3.301022257,0.534756427,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_15,Bacterial ROI data,bacteria_attached,attac to Fila ROI 12,7.753374028,1.196996285,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_16,Bacterial ROI data,bacteria_attached,attac to Fila ROI 13,30.91428392,0.961935722,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_17,Bacterial ROI data,bacteria_attached,attac to Fila ROI 13,8.223342113,1.808588484,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_18,Bacterial ROI data,bacteria_attached,attac to Fila ROI 5,27.27548763,0.865458124,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_19,Bacterial ROI data,bacteria_attached,attac to Fila ROI 7,20.50288743,1.162335238,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_20,Bacterial ROI data,bacteria_attached,attac to Fila ROI 8,5.297109753,0.774548713,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_21,Bacterial ROI data,bacteria_attached,attac to fila ROI 8,11.3071208,1.699362279,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_22,Bacterial ROI data,bacteria_attached,attac to fila ROI 9,17.68152865,0.510812154,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_23,Bacterial ROI data,bacteria_attached,attac to Ha ROI 5,15.17573563,2.295776073,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_24,Bacterial ROI data,bacteria_attached,attac to Ha ROI 6,12.67990363,0.568962962,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_25,Bacterial ROI data,bacteria_attached,attac to Ha ROI 7,14.94023366,1.575602745,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_26,Bacterial ROI data,bacteria_attached,attac to Hi ROI 15,12.31290782,1.605512148,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_29,Bacterial ROI data,bacteria_attached,attac to Jon ROI 10,12.99296828,1.178839573,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_30,Bacterial ROI data,bacteria_attached,attac to Jon ROI 11,4.581826374,1.55383265,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_31,Bacterial ROI data,bacteria_attached,attac to Jon ROI 12,7.188721233,1.213626685,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_32,Bacterial ROI data,bacteria_attached,attac to Juan ROI 12,18.4369129,0.971852091,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_33,Bacterial ROI data,bacteria_attached,Attac to Juan ROI 13,46.82143831,2.373703087,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_34,Bacterial ROI data,bacteria_attached,attac to Juan ROI 14,9.666449572,2.138392867,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_38,Bacterial ROI data,bacteria_attached,Attac to Nan ROI 10,34.98232675,1.584172059,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_39,Bacterial ROI data,bacteria_attached,Attac to Nan ROI 7,39.94329536,2.509244076,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_40,Bacterial ROI data,bacteria_attached,Attac to Nan ROI 8,42.56792047,1.691376437,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_41,Bacterial ROI data,bacteria_attached,Attac to Nan ROI 9,38.86863702,2.092763838,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_43,Bacterial ROI data,bacteria_attached,attac to Roy ROI 9,37.06848652,2.601903991,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_44,Bacterial ROI data,bacteria_attached,Attac to Tin ROI 6,46.2432022,1.717250852,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_45,Bacterial ROI data,bacteria_attached,Attac to Tin ROI 7,19.50247872,1.18497397,low_bacteria_attached
+48,PTEN L C LAB  R3,low,Row_46,Bacterial ROI data,bacteria_attached,Attac to Tin ROI 8,13.35489861,1.377616531,low_bacteria_attached
+45,PTEN L B LAB  R3,low,Row_47,Bacterial ROI data,bacteria_attached,attac to Vic ROI 6,17.0573299,1.325727253,low_bacteria_attached
+45,PTEN L B LAB  R3,low,Row_48,Bacterial ROI data,bacteria_attached,attac to Vic ROI 7,15.4116261,3.679999228,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_50,Bacterial ROI data,bacteria_attached,attac to Yan ROI 13,19.40599823,0.829125641,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_51,Bacterial ROI data,bacteria_attached,attac to Yan ROI 8,15.78885683,1.86501486,low_bacteria_attached
+44,PTEN L B LAB  R2,low,Row_64,Bacterial ROI data,bacteria_attached,Fil att to Fred ROI ,5.488510637,1.077372351,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_65,Bacterial ROI data,bacteria_attached,Fil to Paul ROI 4,5.406619861,1.114117682,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_66,Bacterial ROI data,bacteria_attached,Fil to Paul ROI 5,6.884984279,1.495231524,low_bacteria_attached
+47,PTEN L C LAB  R2,low,Row_67,Bacterial ROI data,bacteria_attached,Fila attac ROI 2,6.57395308,1.27534508,low_bacteria_attached
+47,PTEN L C LAB  R2,low,Row_68,Bacterial ROI data,bacteria_attached,Fila attac ROI 3,7.687311366,1.07250275,low_bacteria_attached
+47,PTEN L C LAB  R2,low,Row_69,Bacterial ROI data,bacteria_attached,Fila attac ROI 6,26.02025148,0.814319959,low_bacteria_attached
+45,PTEN L B LAB  R3,low,Row_70,Bacterial ROI data,bacteria_attached,Fila attac ROI 8,17.32522932,1.308649506,low_bacteria_attached
+42,PTEN L A LAB  R3,low,Row_204,Bacterial ROI data,bacteria_free living,ROI 1,3.288246597,0.284743758,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_205,Bacterial ROI data,bacteria_free living,ROI 1,23.61962462,0.824903682,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_206,Bacterial ROI data,bacteria_free living,ROI 1,40.34958414,1.164894492,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_207,Bacterial ROI data,bacteria_free living,ROI 1,7.166299937,0.964682032,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_208,Bacterial ROI data,bacteria_free living,ROI 1,46.69369006,1.095586584,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_216,Bacterial ROI data,bacteria_free living,ROI 10,6.643437611,0.377832822,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_217,Bacterial ROI data,bacteria_free living,ROI 10,17.27747008,0.60845082,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_218,Bacterial ROI data,bacteria_free living,ROI 10,8.496913991,0.883905249,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_219,Bacterial ROI data,bacteria_free living,ROI 10,10.75526935,1.647616318,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_220,Bacterial ROI data,bacteria_free living,ROI 10,6.363560041,0.820761181,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_221,Bacterial ROI data,bacteria_free living,ROI 10,2.73078294,0.436770574,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_222,Bacterial ROI data,bacteria_free living,ROI 10,16.68763138,1.385254515,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_223,Bacterial ROI data,bacteria_free living,ROI 10,8.683444746,0.956252935,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_224,Bacterial ROI data,bacteria_free living,ROI 10,2.324974871,0.283001206,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_225,Bacterial ROI data,bacteria_free living,ROI 10,4.901799543,0.243508885,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_226,Bacterial ROI data,bacteria_free living,ROI 10,27.61144339,1.106354857,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_227,Bacterial ROI data,bacteria_free living,ROI 10,8.797583877,1.364253952,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_232,Bacterial ROI data,bacteria_free living,ROI 11,2.69896179,0.373592446,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_233,Bacterial ROI data,bacteria_free living,ROI 11,4.488952696,0.987485082,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_234,Bacterial ROI data,bacteria_free living,ROI 11,3.894073174,0.454401616,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_235,Bacterial ROI data,bacteria_free living,ROI 11,11.14738557,0.611375496,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_236,Bacterial ROI data,bacteria_free living,ROI 11,4.91959216,1.246658953,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_237,Bacterial ROI data,bacteria_free living,ROI 11,4.774572492,1.000801353,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_238,Bacterial ROI data,bacteria_free living,ROI 11,5.321975088,0.567174581,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_239,Bacterial ROI data,bacteria_free living,ROI 11,16.50583715,0.528590017,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_240,Bacterial ROI data,bacteria_free living,ROI 11,6.652244351,0.68932266,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_241,Bacterial ROI data,bacteria_free living,ROI 11,14.26266383,0.32318427,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_242,Bacterial ROI data,bacteria_free living,ROI 11,7.700850961,1.057355255,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_243,Bacterial ROI data,bacteria_free living,ROI 11,5.061508278,0.423483333,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_244,Bacterial ROI data,bacteria_free living,ROI 11,1.692109863,0.302050828,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_245,Bacterial ROI data,bacteria_free living,ROI 11,8.614958789,1.521175848,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_249,Bacterial ROI data,bacteria_free living,ROI 12,6.312545816,0.803413168,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_250,Bacterial ROI data,bacteria_free living,ROI 12,10.03179688,0.564878319,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_251,Bacterial ROI data,bacteria_free living,ROI 12,3.806251233,0.458747559,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_252,Bacterial ROI data,bacteria_free living,ROI 12,36.97600609,1.847094701,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_253,Bacterial ROI data,bacteria_free living,ROI 12,16.66353048,1.797957378,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_254,Bacterial ROI data,bacteria_free living,ROI 12,20.90014791,1.471201906,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_255,Bacterial ROI data,bacteria_free living,ROI 12,5.752234979,0.767332579,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_256,Bacterial ROI data,bacteria_free living,ROI 12,11.50639621,0.293239952,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_257,Bacterial ROI data,bacteria_free living,ROI 12,7.963310818,1.202651046,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_258,Bacterial ROI data,bacteria_free living,ROI 12,26.05001032,1.093029939,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_259,Bacterial ROI data,bacteria_free living,ROI 12,3.500078866,0.439790728,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_261,Bacterial ROI data,bacteria_free living,ROI 13,5.286640133,0.302408752,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_262,Bacterial ROI data,bacteria_free living,ROI 13,5.165121468,0.737251392,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_263,Bacterial ROI data,bacteria_free living,ROI 13,22.26291268,0.632067117,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_264,Bacterial ROI data,bacteria_free living,ROI 13,18.03092263,1.310286848,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_265,Bacterial ROI data,bacteria_free living,ROI 13,13.57040265,0.487927256,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_266,Bacterial ROI data,bacteria_free living,ROI 13,39.09031354,1.859477303,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_267,Bacterial ROI data,bacteria_free living,ROI 13,9.134644595,1.472117781,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_268,Bacterial ROI data,bacteria_free living,ROI 13,7.16278109,1.072042594,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_270,Bacterial ROI data,bacteria_free living,ROI 14,23.33921094,0.94026291,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_271,Bacterial ROI data,bacteria_free living,ROI 14,2.692012385,0.501424325,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_272,Bacterial ROI data,bacteria_free living,ROI 14,3.960458111,0.548761548,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_273,Bacterial ROI data,bacteria_free living,ROI 14,3.390940927,0.519124199,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_274,Bacterial ROI data,bacteria_free living,ROI 14,14.86733443,2.866092039,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_275,Bacterial ROI data,bacteria_free living,ROI 14,33.86494905,0.681389418,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_276,Bacterial ROI data,bacteria_free living,ROI 14,13.25346495,0.304847629,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_277,Bacterial ROI data,bacteria_free living,ROI 14,5.653735175,0.769367982,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_279,Bacterial ROI data,bacteria_free living,ROI 15,6.028543835,0.822704976,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_280,Bacterial ROI data,bacteria_free living,ROI 15,3.876276665,0.546356424,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_281,Bacterial ROI data,bacteria_free living,ROI 15,33.3487086,1.06706943,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_282,Bacterial ROI data,bacteria_free living,ROI 15,5.459092287,0.802965897,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_284,Bacterial ROI data,bacteria_free living,ROI 16,7.843544366,1.054754179,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_285,Bacterial ROI data,bacteria_free living,ROI 16,2.927433729,0.480465133,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_286,Bacterial ROI data,bacteria_free living,ROI 16,19.04605845,0.478620255,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_288,Bacterial ROI data,bacteria_free living,ROI 17,4.499643948,0.519308719,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_289,Bacterial ROI data,bacteria_free living,ROI 17,18.51946968,0.601521247,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_290,Bacterial ROI data,bacteria_free living,ROI 17,20.43585056,1.654641877,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_292,Bacterial ROI data,bacteria_free living,ROI 18,12.13331046,0.609343717,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_294,Bacterial ROI data,bacteria_free living,ROI 19,2.957254378,0.373638641,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_304,Bacterial ROI data,bacteria_free living,ROI 2,28.26389708,0.563688026,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_306,Bacterial ROI data,bacteria_free living,ROI 2,7.145664698,0.556638206,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_307,Bacterial ROI data,bacteria_free living,ROI 2,17.75663506,0.714910656,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_308,Bacterial ROI data,bacteria_free living,ROI 2,36.84026095,1.343586876,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_309,Bacterial ROI data,bacteria_free living,ROI 2,3.050855939,0.463114659,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_310,Bacterial ROI data,bacteria_free living,ROI 2,7.970880244,1.165944721,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_311,Bacterial ROI data,bacteria_free living,ROI 2,7.409517297,0.824494902,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_316,Bacterial ROI data,bacteria_free living,ROI 2,30.25455638,0.753301001,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_329,Bacterial ROI data,bacteria_free living,ROI 3,5.005376866,0.44251752,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_330,Bacterial ROI data,bacteria_free living,ROI 3,16.74839525,0.507861022,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_331,Bacterial ROI data,bacteria_free living,ROI 3,9.102574194,0.705702861,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_332,Bacterial ROI data,bacteria_free living,ROI 3,23.49973243,0.172133653,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_333,Bacterial ROI data,bacteria_free living,ROI 3,19.88073019,0.517565007,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_334,Bacterial ROI data,bacteria_free living,ROI 3,21.54080045,0.546878355,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_335,Bacterial ROI data,bacteria_free living,ROI 3,7.814904015,1.151355756,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_336,Bacterial ROI data,bacteria_free living,ROI 3,8.307357867,1.464444781,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_337,Bacterial ROI data,bacteria_free living,ROI 3,11.60788645,2.025893536,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_338,Bacterial ROI data,bacteria_free living,ROI 3,11.39681226,1.741045004,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_339,Bacterial ROI data,bacteria_free living,ROI 3,15.5312853,2.995190174,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_340,Bacterial ROI data,bacteria_free living,ROI 3,16.18434196,0.542263104,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_341,Bacterial ROI data,bacteria_free living,ROI 3,14.55332497,2.344345099,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_352,Bacterial ROI data,bacteria_free living,ROI 4,6.653496934,1.178066458,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_353,Bacterial ROI data,bacteria_free living,ROI 4,11.91851892,1.222913633,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_354,Bacterial ROI data,bacteria_free living,ROI 4,3.438038415,0.40147193,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_355,Bacterial ROI data,bacteria_free living,ROI 4,17.52563154,0.606230223,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_356,Bacterial ROI data,bacteria_free living,ROI 4,27.43199499,1.233339455,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_357,Bacterial ROI data,bacteria_free living,ROI 4,2.781297383,0.179346246,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_358,Bacterial ROI data,bacteria_free living,ROI 4,7.427247814,0.940070357,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_359,Bacterial ROI data,bacteria_free living,ROI 4,0.369751175,0.112401795,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_360,Bacterial ROI data,bacteria_free living,ROI 4,36.39162365,1.545457143,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_361,Bacterial ROI data,bacteria_free living,ROI 4,45.12956515,2.408262057,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_362,Bacterial ROI data,bacteria_free living,ROI 4,4.206936369,0.538990765,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_363,Bacterial ROI data,bacteria_free living,ROI 4,22.60454329,0.643440373,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_364,Bacterial ROI data,bacteria_free living,ROI 4,6.697497394,0.883210773,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_365,Bacterial ROI data,bacteria_free living,ROI 4,4.095552786,0.516282769,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_366,Bacterial ROI data,bacteria_free living,ROI 4,4.288945227,0.370566837,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_374,Bacterial ROI data,bacteria_free living,ROI 5,7.301073609,1.235392399,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_375,Bacterial ROI data,bacteria_free living,ROI 5,5.514935056,0.664152313,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_376,Bacterial ROI data,bacteria_free living,ROI 5,10.0627758,1.578835112,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_377,Bacterial ROI data,bacteria_free living,ROI 5,1.423871072,0.161477041,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_378,Bacterial ROI data,bacteria_free living,ROI 5,2.632825906,0.346400982,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_379,Bacterial ROI data,bacteria_free living,ROI 5,21.97684443,0.291563379,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_380,Bacterial ROI data,bacteria_free living,ROI 5,6.757113034,0.501471879,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_381,Bacterial ROI data,bacteria_free living,ROI 5,19.59766494,0.511742816,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_382,Bacterial ROI data,bacteria_free living,ROI 5,13.83847841,0.462061651,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_383,Bacterial ROI data,bacteria_free living,ROI 5,0.580905887,0.142240993,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_384,Bacterial ROI data,bacteria_free living,ROI 5,14.23163833,0.429037927,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_385,Bacterial ROI data,bacteria_free living,ROI 5,11.1025435,0.465860954,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_386,Bacterial ROI data,bacteria_free living,ROI 5,7.565156715,1.124404441,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_387,Bacterial ROI data,bacteria_free living,ROI 5,4.850575772,0.748793557,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_388,Bacterial ROI data,bacteria_free living,ROI 5,7.480499919,0.957705335,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_389,Bacterial ROI data,bacteria_free living,ROI 5,7.537156092,1.076424306,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_390,Bacterial ROI data,bacteria_free living,ROI 5,9.039542968,1.678942102,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_393,Bacterial ROI data,bacteria_free living,ROI 5,3.729240494,0.505613288,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_394,Bacterial ROI data,bacteria_free living,ROI 5,7.459646575,0.930234653,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_403,Bacterial ROI data,bacteria_free living,ROI 6,8.51009747,1.483482726,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_404,Bacterial ROI data,bacteria_free living,ROI 6,3.683894796,1.043850005,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_405,Bacterial ROI data,bacteria_free living,ROI 6,2.686730618,0.360184047,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_406,Bacterial ROI data,bacteria_free living,ROI 6,11.03612078,0.421030639,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_407,Bacterial ROI data,bacteria_free living,ROI 6,8.341978101,0.540020461,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_408,Bacterial ROI data,bacteria_free living,ROI 6,24.37645775,0.87230895,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_409,Bacterial ROI data,bacteria_free living,ROI 6,4.492633022,0.941626612,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_410,Bacterial ROI data,bacteria_free living,ROI 6,7.583620672,1.046526324,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_411,Bacterial ROI data,bacteria_free living,ROI 6,16.97678036,2.5168601,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_412,Bacterial ROI data,bacteria_free living,ROI 6,8.639003886,0.843923633,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_413,Bacterial ROI data,bacteria_free living,ROI 6,2.855214422,0.554905687,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_414,Bacterial ROI data,bacteria_free living,ROI 6,22.9434146,1.149775397,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_415,Bacterial ROI data,bacteria_free living,ROI 6,4.436209534,0.583861728,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_416,Bacterial ROI data,bacteria_free living,ROI 6,29.44912941,0.635019907,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_417,Bacterial ROI data,bacteria_free living,ROI 6,6.842144521,0.819036766,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_418,Bacterial ROI data,bacteria_free living,ROI 6,4.408971086,0.397392982,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_419,Bacterial ROI data,bacteria_free living,ROI 6,11.61690093,2.208297476,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_422,Bacterial ROI data,bacteria_free living,ROI 6,8.2410109,1.352117892,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_429,Bacterial ROI data,bacteria_free living,ROI 7,2.658396853,0.531643491,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_430,Bacterial ROI data,bacteria_free living,ROI 7,10.79844275,0.496039242,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_431,Bacterial ROI data,bacteria_free living,ROI 7,53.84410144,2.675477178,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_432,Bacterial ROI data,bacteria_free living,ROI 7,16.65926706,1.257173507,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_433,Bacterial ROI data,bacteria_free living,ROI 7,12.0193092,1.755688632,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_434,Bacterial ROI data,bacteria_free living,ROI 7,47.63131595,1.344294338,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_435,Bacterial ROI data,bacteria_free living,ROI 7,11.79941973,1.665278587,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_436,Bacterial ROI data,bacteria_free living,ROI 7,6.249137026,0.873091468,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_437,Bacterial ROI data,bacteria_free living,ROI 7,20.83847491,0.517971027,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_438,Bacterial ROI data,bacteria_free living,ROI 7,12.06908185,0.678498945,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_439,Bacterial ROI data,bacteria_free living,ROI 7,7.953591911,1.030622312,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_440,Bacterial ROI data,bacteria_free living,ROI 7,18.05091223,0.569229032,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_443,Bacterial ROI data,bacteria_free living,ROI 7,8.128245378,1.238016472,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_449,Bacterial ROI data,bacteria_free living,ROI 8,6.41318122,1.376199858,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_450,Bacterial ROI data,bacteria_free living,ROI 8,7.209074547,0.971428591,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_451,Bacterial ROI data,bacteria_free living,ROI 8,19.79030804,0.285267695,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_452,Bacterial ROI data,bacteria_free living,ROI 8,9.471081932,0.331973168,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_453,Bacterial ROI data,bacteria_free living,ROI 8,24.53143167,0.899942897,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_454,Bacterial ROI data,bacteria_free living,ROI 8,5.141980906,0.505623337,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_455,Bacterial ROI data,bacteria_free living,ROI 8,16.94007134,1.384287717,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_456,Bacterial ROI data,bacteria_free living,ROI 8,5.293665863,0.663259487,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_457,Bacterial ROI data,bacteria_free living,ROI 8,2.927986536,0.331006373,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_458,Bacterial ROI data,bacteria_free living,ROI 8,22.97230081,0.988760836,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_459,Bacterial ROI data,bacteria_free living,ROI 8,43.8150179,1.684250114,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_460,Bacterial ROI data,bacteria_free living,ROI 8,6.574944805,0.820577506,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_462,Bacterial ROI data,bacteria_free living,ROI 8,5.162799655,0.588837228,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_467,Bacterial ROI data,bacteria_free living,ROI 9,15.54788976,1.141988542,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_468,Bacterial ROI data,bacteria_free living,ROI 9,5.502734817,0.389576635,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_469,Bacterial ROI data,bacteria_free living,ROI 9,8.862676131,1.213163118,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_470,Bacterial ROI data,bacteria_free living,ROI 9,7.23478064,1.14252821,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_471,Bacterial ROI data,bacteria_free living,ROI 9,9.288873466,0.826260982,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_472,Bacterial ROI data,bacteria_free living,ROI 9,24.23362808,1.41575692,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_473,Bacterial ROI data,bacteria_free living,ROI 9,3.587444102,0.396133033,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_474,Bacterial ROI data,bacteria_free living,ROI 9,7.841445111,1.18698318,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_475,Bacterial ROI data,bacteria_free living,ROI 9,8.683350814,1.283811454,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_476,Bacterial ROI data,bacteria_free living,ROI 9,28.24052905,0.45617754,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_477,Bacterial ROI data,bacteria_free living,ROI 9,5.522798986,0.768695662,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_479,Bacterial ROI data,bacteria_free living,ROI 9,6.968562973,1.053714214,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_72,Bacterial ROI data,bacteria_free living,Fila ROI 10,29.59003755,0.917041178,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_73,Bacterial ROI data,bacteria_free living,Fila ROI 10,8.211751404,1.246726093,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_74,Bacterial ROI data,bacteria_free living,Fila ROI 18,20.97337819,1.134142957,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_75,Bacterial ROI data,bacteria_free living,Fila ROI 2,6.082550671,1.124857813,low_bacteria_freeliving
+48,PTEN L C LAB  R3,low,Row_76,Bacterial ROI data,bacteria_free living,Fila ROI 3,8.147742352,0.756773429,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_78,Bacterial ROI data,bacteria_free living,Fila ROI 4,34.81412591,0.82224319,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_79,Bacterial ROI data,bacteria_free living,Fila ROI 5,6.293162338,1.061590251,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_80,Bacterial ROI data,bacteria_free living,Fila ROI 6,41.82092601,0.565642674,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_81,Bacterial ROI data,bacteria_free living,Fila ROI 6,7.312308739,1.08681365,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_82,Bacterial ROI data,bacteria_free living,Fila ROI 6,6.351951968,1.61001187,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_83,Bacterial ROI data,bacteria_free living,Fila ROI 7,17.97997464,1.051859884,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_84,Bacterial ROI data,bacteria_free living,Fila ROI 7,6.569859906,0.868296361,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_85,Bacterial ROI data,bacteria_free living,Fila ROI 7,9.764567566,1.243146379,low_bacteria_freeliving
+45,PTEN L B LAB  R3,low,Row_86,Bacterial ROI data,bacteria_free living,Fila ROI 7,3.92279658,0.431252101,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_87,Bacterial ROI data,bacteria_free living,Fila ROI 8,5.573175681,0.957730039,low_bacteria_freeliving
+42,PTEN L A LAB  R3,low,Row_88,Bacterial ROI data,bacteria_free living,Fila ROI 8,5.493498065,0.738331644,low_bacteria_freeliving
+44,PTEN L B LAB  R2,low,Row_89,Bacterial ROI data,bacteria_free living,Fila ROI 9,4.142140104,0.430109992,low_bacteria_freeliving
+47,PTEN L C LAB  R2,low,Row_90,Bacterial ROI data,bacteria_free living,Fila ROI 9,4.32167965,0.648154434,low_bacteria_freeliving
+73-killed@1_6.im,Killed control,low,Row_481,Bacterial Controls - to plot,bacteria,ROI 2,-0.031165272,0.031533672,
+73-killed@1_6.im,Killed control,low,Row_482,Bacterial Controls - to plot,bacteria,ROI 3,-0.014095401,0.060271573,
+73-killed@1_6.im,Killed control,low,Row_483,Bacterial Controls - to plot,bacteria,ROI 4,-0.005777414,0.010926358,
+73-killed@1_6.im,Killed control,low,Row_484,Bacterial Controls - to plot,bacteria,ROI 5,-0.010072221,-0.007819069,
+73-killed@1_6.im,Killed control,low,Row_485,Bacterial Controls - to plot,bacteria,ROI 6,0.012284375,0.01820172,
+73-killed@1_4.im,Killed control,low,Row_487,Bacterial Controls - to plot,bacteria,ROI 2,0.000412696,0.073952657,
+73-killed@1_4.im,Killed control,low,Row_488,Bacterial Controls - to plot,bacteria,ROI 3,-0.001137969,-0.025971906,
+73-killed@1_4.im,Killed control,low,Row_489,Bacterial Controls - to plot,bacteria,ROI 4,0.009858278,0.050096333,
+73-killed@1_3.im,Killed control,low,Row_492,Bacterial Controls - to plot,bacteria,ROI 3,0.008471405,-0.02151593,
+73-killed@1_3.im,Killed control,low,Row_493,Bacterial Controls - to plot,bacteria,ROI 4,0.001912878,0.059222957,
+73-killed@1_3.im,Killed control,low,Row_494,Bacterial Controls - to plot,bacteria,ROI 5,0.035227915,0.042292728,
+73-killed@1_2.im,Killed control,low,Row_496,Bacterial Controls - to plot,bacteria,ROI 2,0.01533911,0.034512901,
+73-killed@1_2.im,Killed control,low,Row_497,Bacterial Controls - to plot,bacteria,ROI 3,0.012431922,0.022934573,
+73-killed@1_2.im,Killed control,low,Row_498,Bacterial Controls - to plot,bacteria,ROI 4,0.017392556,0.091614309,
+58,Bacteria only (Low Fe),low,(From Feb 2025 Pt Fe SIP data sheet),Bacterial Controls - to plot,bacteria,ROI 1,81.51000667,0.360275111,
+58,Bacteria only (Low Fe),low,(From Feb 2025 Pt Fe SIP data sheet),Bacterial Controls - to plot,bacteria,ROI 1,1.766738111,0.046577591,
+58,Bacteria only (Low Fe),low,(From Feb 2025 Pt Fe SIP data sheet),Bacterial Controls - to plot,bacteria,ROI 1,4.46085296,0.098715031,
+58,Bacteria only (Low Fe),low,(From Feb 2025 Pt Fe SIP data sheet),Bacterial Controls - to plot,bacteria,ROI 1,138.4672773,0.151925319,
+58,Bacteria only (Low Fe),low,(From Feb 2025 Pt Fe SIP data sheet),Bacterial Controls - to plot,bacteria,ROI 2,113.2600902,0.51247979,
+58,Bacteria only (Low Fe),low,(From Feb 2025 Pt Fe SIP data sheet),Bacterial Controls - to plot,bacteria,ROI 2,29.09272469,0.185234964,
+58,Bacteria only (Low Fe),low,(From Feb 2025 Pt Fe SIP data sheet),Bacterial Controls - to plot,bacteria,ROI 2,0.890511396,0.061293351,
+58,Bacteria only (Low Fe),low,(From Feb 2025 Pt Fe SIP data sheet),Bacterial Controls - to plot,bacteria,ROI 2,184.8643427,0.759139365,
+44,PTEN L B LAB  R2,low,Row_111,Pt_net,Pt,Pt Fred ROI 1,16.05923697,3.512869557,
+44,PTEN L B LAB  R2,low,Row_112,Pt_net,Pt,Pt ROI 2,17.84295342,4.788653576,
+44,PTEN L B LAB  R2,low,Row_113,Pt_net,Pt,Pt ROI 3,24.48744298,4.557410976,
+44,PTEN L B LAB  R2,low,Row_114,Pt_net,Pt,Pt Yan ROI 1,15.79724241,4.241802589,
+44,PTEN L B LAB  R2,low,Row_115,Pt_net,Pt,Pt Jon ROI 2,9.460446022,2.653365588,
+44,PTEN L B LAB  R2,low,Row_116,Pt_net,Pt,Pt ROI 3,17.66400613,4.595183077,
+44,PTEN L B LAB  R2,low,Row_117,Pt_net,Pt,Pt ROI 4,20.13663048,3.563582516,
+44,PTEN L B LAB  R2,low,Row_118,Pt_net,Pt,Pt ROI 5,19.32969637,3.994041004,
+44,PTEN L B LAB  R2,low,Row_119,Pt_net,Pt,Pt ROI 1,19.12153981,4.117655733,
+44,PTEN L B LAB  R2,low,Row_120,Pt_net,Pt,Pt Hi ROI 2,16.45531046,4.253559092,
+44,PTEN L B LAB  R2,low,Row_121,Pt_net,Pt,Pt ROI 3,17.58475126,4.614450458,
+44,PTEN L B LAB  R2,low,Row_122,Pt_net,Pt,Pt ROI 4,9.694131919,3.070732881,
+44,PTEN L B LAB  R2,low,Row_123,Pt_net,Pt,Pt ROI 1,14.41001052,3.822055786,
+44,PTEN L B LAB  R2,low,Row_124,Pt_net,Pt,Pt ROI 2,16.3620811,4.460460921,
+44,PTEN L B LAB  R2,low,Row_125,Pt_net,Pt,Pt ROI 3,12.9564864,3.073369633,
+44,PTEN L B LAB  R2,low,Row_126,Pt_net,Pt,Pt ROI 4,8.897788327,2.294584851,
+44,PTEN L B LAB  R2,low,Row_127,Pt_net,Pt,Pt Roy ROI 1,16.23222051,4.856279725,
+44,PTEN L B LAB  R2,low,Row_128,Pt_net,Pt,Pt ROI 2,13.81787183,2.952449352,
+44,PTEN L B LAB  R2,low,Row_129,Pt_net,Pt,Pt ROI 3,15.73059553,3.377741523,
+42,PTEN L A LAB  R3,low,Row_130,Pt_net,Pt,Pt ROI 1,3.773891921,0.347866773,
+42,PTEN L A LAB  R3,low,Row_131,Pt_net,Pt,Pt ROI 2,13.99762,2.689006595,
+42,PTEN L A LAB  R3,low,Row_132,Pt_net,Pt,Pt ROI 3,15.10484246,4.078571549,
+42,PTEN L A LAB  R3,low,Row_133,Pt_net,Pt,Pt Juan ROI 1,17.26473499,4.865476783,
+42,PTEN L A LAB  R3,low,Row_134,Pt_net,Pt,Pt ROI 2,19.69829237,5.913769778,
+42,PTEN L A LAB  R3,low,Row_135,Pt_net,Pt,Pt ROI 3,24.06623511,7.196703923,
+42,PTEN L A LAB  R3,low,Row_136,Pt_net,Pt,Pt ROI 15,21.45713768,4.820294148,
+42,PTEN L A LAB  R3,low,Row_137,Pt_net,Pt,Pt ROI 1,17.6578565,4.021098567,
+42,PTEN L A LAB  R3,low,Row_138,Pt_net,Pt,Pt Paul ROI 3,14.88189798,4.402749823,
+47,PTEN L C LAB  R2,low,Row_139,Pt_net,Pt,Pt ROI 1,16.8774071,2.578543267,
+47,PTEN L C LAB  R2,low,Row_140,Pt_net,Pt,Pt ROI 1,20.52249113,3.277752252,
+47,PTEN L C LAB  R2,low,Row_141,Pt_net,Pt,Pt ROI 1,21.13602938,3.588277991,
+47,PTEN L C LAB  R2,low,Row_142,Pt_net,Pt,Pt ROI 1,28.60590981,4.47988549,
+47,PTEN L C LAB  R2,low,Row_143,Pt_net,Pt,Pt ROI 1,10.47907454,2.205332994,
+47,PTEN L C LAB  R2,low,Row_144,Pt_net,Pt,Pt ROI 2,15.73133591,3.301528883,
+47,PTEN L C LAB  R2,low,Row_145,Pt_net,Pt,Pt ROI 3,16.06224115,3.908145789,
+47,PTEN L C LAB  R2,low,Row_146,Pt_net,Pt,Pt ROI 4,16.13162309,3.496898256,
+47,PTEN L C LAB  R2,low,Row_147,Pt_net,Pt,Pt ROI 1,17.01876235,4.012474786,
+47,PTEN L C LAB  R2,low,Row_148,Pt_net,Pt,Pt ROI 2,13.52011002,3.096607727,
+47,PTEN L C LAB  R2,low,Row_149,Pt_net,Pt,Pt ROI 3,12.01951592,2.961669128,
+45,PTEN L B LAB  R3,low,Row_150,Pt_net,Pt,Pt ROI 1,10.27289396,2.333571862,
+45,PTEN L B LAB  R3,low,Row_151,Pt_net,Pt,Pt ROI 2,11.43626688,2.882090663,
+45,PTEN L B LAB  R3,low,Row_152,Pt_net,Pt,Pt ROI 3,13.10604965,3.053427076,
+45,PTEN L B LAB  R3,low,Row_153,Pt_net,Pt,Pt ROI 4,15.21810292,3.33239239,
+45,PTEN L B LAB  R3,low,Row_154,Pt_net,Pt,Pt ROI 5,17.65602184,4.382605699,
+45,PTEN L B LAB  R3,low,Row_155,Pt_net,Pt,Pt ROI 1,12.54455568,2.730203771,
+45,PTEN L B LAB  R3,low,Row_156,Pt_net,Pt,Pt ROI 2,13.66910022,3.441819526,
+45,PTEN L B LAB  R3,low,Row_157,Pt_net,Pt,Pt ROI 1,12.93803304,3.140148601,
+45,PTEN L B LAB  R3,low,Row_158,Pt_net,Pt,Pt ROI 2,14.44901882,3.681588131,
+45,PTEN L B LAB  R3,low,Row_159,Pt_net,Pt,Pt ROI 3,11.96076568,2.680665909,
+45,PTEN L B LAB  R3,low,Row_160,Pt_net,Pt,Pt Vic ROI 4,16.35128379,3.732734908,
+45,PTEN L B LAB  R3,low,Row_161,Pt_net,Pt,Pt ROI 1,13.57173492,3.97602449,
+45,PTEN L B LAB  R3,low,Row_162,Pt_net,Pt,Pt ROI 2,15.10681352,3.375508325,
+45,PTEN L B LAB  R3,low,Row_163,Pt_net,Pt,Pt ROI 3,18.33426515,4.459059661,
+45,PTEN L B LAB  R3,low,Row_164,Pt_net,Pt,Pt ROI 4,18.49673435,5.199637341,
+45,PTEN L B LAB  R3,low,Row_165,Pt_net,Pt,Pt ROI 5,14.69688604,4.203219231,
+45,PTEN L B LAB  R3,low,Row_166,Pt_net,Pt,Pt ROI 6,11.94636414,2.602857188,
+45,PTEN L B LAB  R3,low,Row_167,Pt_net,Pt,Pt ROI 1,15.5157453,4.296358951,
+45,PTEN L B LAB  R3,low,Row_168,Pt_net,Pt,Pt ROI 2,13.18222076,3.259110416,
+45,PTEN L B LAB  R3,low,Row_169,Pt_net,Pt,Pt ROI 3,9.319193743,2.558222855,
+45,PTEN L B LAB  R3,low,Row_170,Pt_net,Pt,Pt ROI 4,15.66996109,4.031378431,
+48,PTEN L C LAB  R3,low,Row_171,Pt_net,Pt,Pt Nan ROI 1,19.79960081,5.512911791,
+48,PTEN L C LAB  R3,low,Row_172,Pt_net,Pt,Pt ROI 2,20.72700914,5.009322511,
+48,PTEN L C LAB  R3,low,Row_173,Pt_net,Pt,Pt ROI 3,20.60749937,6.821936301,
+48,PTEN L C LAB  R3,low,Row_174,Pt_net,Pt,Pt ROI 4,19.36798262,5.964709329,
+48,PTEN L C LAB  R3,low,Row_175,Pt_net,Pt,Pt ROI 5,16.70209776,4.340980414,
+48,PTEN L C LAB  R3,low,Row_176,Pt_net,Pt,Pt ROI 1,20.22855669,5.266251005,
+48,PTEN L C LAB  R3,low,Row_177,Pt_net,Pt,Pt ROI 2,15.45137664,4.074926486,
+48,PTEN L C LAB  R3,low,Row_178,Pt_net,Pt,Pt ROI 3,6.329455939,1.633939922,
+48,PTEN L C LAB  R3,low,Row_179,Pt_net,Pt,Pt ROI 4,11.11338596,1.416926264,
+48,PTEN L C LAB  R3,low,Row_180,Pt_net,Pt,Pt Tin ROI 1,18.09569762,5.528299428,
+48,PTEN L C LAB  R3,low,Row_181,Pt_net,Pt,Pt ROI 2,19.46153092,4.50815676,
+48,PTEN L C LAB  R3,low,Row_182,Pt_net,Pt,Pt ROI 1,16.25211745,2.699402028,
+48,PTEN L C LAB  R3,low,Row_183,Pt_net,Pt,Pt ROI 1,15.33761934,3.254000232,
+48,PTEN L C LAB  R3,low,Row_184,Pt_net,Pt,Pt ROI 2,28.38314589,5.727977584,
+48,PTEN L C LAB  R3,low,Row_193,Pt_net,Pt,Pt ROI 1,21.81788046,5.379025626,
+48,PTEN L C LAB  R3,low,Row_194,Pt_net,Pt,Pt ROI 1,18.49738108,5.256650858,
+48,PTEN L C LAB  R3,low,Row_195,Pt_net,Pt,Pt ROI 2,16.76370188,4.939941607,
+48,PTEN L C LAB  R3,low,Row_196,Pt_net,Pt,Pt ROI 3,15.35128286,4.552067182,
+48,PTEN L C LAB  R3,low,Row_197,Pt_net,Pt,Pt ROI 4,24.0117798,5.533681263,
+48,PTEN L C LAB  R3,low,Row_198,Pt_net,Pt,Pt ROI 1,23.82367277,5.623298868,
+36,PTEN H B LAB  R3,high,Row_13,Bacterial ROI data,bacteria_attached,attac to Bob ROI 2,23.61936141,3.22485046,high_bacteria_attached
+36,PTEN H B LAB  R3,high,Row_27,Bacterial ROI data,bacteria_attached,attac to Joe ROI 7,18.28553743,2.600336663,high_bacteria_attached
+36,PTEN H B LAB  R3,high,Row_28,Bacterial ROI data,bacteria_attached,attac to Joe ROI 8,24.46723544,2.061638727,high_bacteria_attached
+38,PTEN H C LAB  R2,high,Row_35,Bacterial ROI data,bacteria_attached,attac to Luke ROI 4,9.899235202,2.419876779,high_bacteria_attached
+38,PTEN H C LAB  R2,high,Row_36,Bacterial ROI data,bacteria_attached,attac to Luke ROI 5,11.92344422,1.91892178,high_bacteria_attached
+38,PTEN H C LAB  R2,high,Row_37,Bacterial ROI data,bacteria_attached,attac to Luke ROI 8,14.84806552,1.575338666,high_bacteria_attached
+36,PTEN H B LAB  R3,high,Row_42,Bacterial ROI data,bacteria_attached,attac to Rob ROI 3,25.87090954,1.763713767,high_bacteria_attached
+38,PTEN H C LAB  R2,high,Row_49,Bacterial ROI data,bacteria_attached,attac to Wes ROI 6,9.391488395,3.265164272,high_bacteria_attached
+38,PTEN H C LAB  R2,high,Row_52,Bacterial ROI data,bacteria_attached,attac to Zak ROI 4,16.00234863,3.015407131,high_bacteria_attached
+38,PTEN H C LAB  R2,high,Row_53,Bacterial ROI data,bacteria_attached,attac to Zak ROI 5,21.71526191,3.542406294,high_bacteria_attached
+36,PTEN H B LAB  R3,high,Row_54,Bacterial ROI data,bacteria_attached,attach to Joe ROI 10,21.7880889,1.915787976,high_bacteria_attached
+36,PTEN H B LAB  R3,high,Row_55,Bacterial ROI data,bacteria_attached,attach to Joe ROI 9,13.06676097,1.916946927,high_bacteria_attached
+36,PTEN H B LAB  R3,high,Row_56,Bacterial ROI data,bacteria_attached,attached fila ROI 9,17.96787692,1.966408793,high_bacteria_attached
+35,PTEN H B LAB  R2,high,Row_57,Bacterial ROI data,bacteria_attached,attached ROI 3,19.19063354,3.24113899,high_bacteria_attached
+35,PTEN H B LAB  R2,high,Row_58,Bacterial ROI data,bacteria_attached,attached ROI 5,15.89749386,2.245036577,high_bacteria_attached
+36,PTEN H B LAB  R3,high,Row_59,Bacterial ROI data,bacteria_attached,attached ROI 5,16.11473808,3.315754877,high_bacteria_attached
+35,PTEN H B LAB  R2,high,Row_60,Bacterial ROI data,bacteria_attached,attached ROI 7,23.76157249,3.808241608,high_bacteria_attached
+36,PTEN H B LAB  R3,high,Row_61,Bacterial ROI data,bacteria_attached,attached ROI 7,18.27778748,6.492660202,high_bacteria_attached
+36,PTEN H B LAB  R3,high,Row_62,Bacterial ROI data,bacteria_attached,attached ROI 8,17.45580153,4.023580031,high_bacteria_attached
+38,PTEN H C LAB  R2,high,Row_63,Bacterial ROI data,bacteria_attached,bac attac to fila RO,26.20549243,1.799132744,high_bacteria_attached
+35,PTEN H B LAB  R2,high,Row_199,Bacterial ROI data,bacteria_free living,ROI 1,8.124257011,2.378414414,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_200,Bacterial ROI data,bacteria_free living,ROI 1,21.89546475,1.366027694,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_201,Bacterial ROI data,bacteria_free living,ROI 1,15.14555456,3.059698523,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_202,Bacterial ROI data,bacteria_free living,ROI 1,13.37149714,1.911253122,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_203,Bacterial ROI data,bacteria_free living,ROI 1,14.0896597,2.947497075,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_213,Bacterial ROI data,bacteria_free living,ROI 10,5.514568413,1.121042555,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_214,Bacterial ROI data,bacteria_free living,ROI 10,8.98365472,1.884106079,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_215,Bacterial ROI data,bacteria_free living,ROI 10,11.96075053,2.08896633,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_228,Bacterial ROI data,bacteria_free living,ROI 11,15.15188189,3.820035583,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_229,Bacterial ROI data,bacteria_free living,ROI 11,16.31865853,1.604462847,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_230,Bacterial ROI data,bacteria_free living,ROI 11,15.83873075,4.990837468,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_231,Bacterial ROI data,bacteria_free living,ROI 11,11.08523454,1.164186915,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_246,Bacterial ROI data,bacteria_free living,ROI 12,19.77043432,1.553211358,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_247,Bacterial ROI data,bacteria_free living,ROI 12,15.32706301,2.028847759,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_248,Bacterial ROI data,bacteria_free living,ROI 12,10.95543026,3.809692512,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_260,Bacterial ROI data,bacteria_free living,ROI 13,6.509812206,1.184421482,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_269,Bacterial ROI data,bacteria_free living,ROI 14,19.53494003,2.954107486,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_278,Bacterial ROI data,bacteria_free living,ROI 15,16.80469038,4.974688997,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_283,Bacterial ROI data,bacteria_free living,ROI 16,4.530126354,1.356160214,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_287,Bacterial ROI data,bacteria_free living,ROI 17,5.697519871,1.795949943,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_291,Bacterial ROI data,bacteria_free living,ROI 18,6.371451008,1.495883849,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_293,Bacterial ROI data,bacteria_free living,ROI 19,8.167165875,2.492416797,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_295,Bacterial ROI data,bacteria_free living,ROI 2,17.4516881,2.143297842,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_296,Bacterial ROI data,bacteria_free living,ROI 2,5.546718251,1.663357635,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_297,Bacterial ROI data,bacteria_free living,ROI 2,9.051851559,1.02524307,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_298,Bacterial ROI data,bacteria_free living,ROI 2,31.60641564,1.063196691,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_299,Bacterial ROI data,bacteria_free living,ROI 2,15.57069994,3.518927654,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_300,Bacterial ROI data,bacteria_free living,ROI 2,23.66327311,3.081871163,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_301,Bacterial ROI data,bacteria_free living,ROI 2,20.01671441,2.117431275,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_302,Bacterial ROI data,bacteria_free living,ROI 2,13.35559799,2.390330918,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_303,Bacterial ROI data,bacteria_free living,ROI 2,8.542929401,2.861693389,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_317,Bacterial ROI data,bacteria_free living,ROI 20,9.395403295,2.408453755,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_318,Bacterial ROI data,bacteria_free living,ROI 21,37.47419798,2.086816201,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_319,Bacterial ROI data,bacteria_free living,ROI 3,30.30322592,2.514925452,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_320,Bacterial ROI data,bacteria_free living,ROI 3,34.15382215,1.185102332,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_321,Bacterial ROI data,bacteria_free living,ROI 3,13.68465612,4.604504103,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_322,Bacterial ROI data,bacteria_free living,ROI 3,26.29624402,2.448387126,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_323,Bacterial ROI data,bacteria_free living,ROI 3,15.92828964,1.035929185,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_324,Bacterial ROI data,bacteria_free living,ROI 3,6.679542098,1.584625571,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_325,Bacterial ROI data,bacteria_free living,ROI 3,35.10912279,1.032242999,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_326,Bacterial ROI data,bacteria_free living,ROI 3,10.35755544,2.551762312,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_327,Bacterial ROI data,bacteria_free living,ROI 3,14.11146199,4.303041501,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_328,Bacterial ROI data,bacteria_free living,ROI 3,15.89493215,0.887621112,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_342,Bacterial ROI data,bacteria_free living,ROI 4,21.04922931,4.806665121,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_343,Bacterial ROI data,bacteria_free living,ROI 4,17.35185576,1.037190536,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_344,Bacterial ROI data,bacteria_free living,ROI 4,8.939565661,2.293501709,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_345,Bacterial ROI data,bacteria_free living,ROI 4,10.25606596,3.526578731,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_346,Bacterial ROI data,bacteria_free living,ROI 4,8.201188283,2.842823957,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_347,Bacterial ROI data,bacteria_free living,ROI 4,10.38937095,1.655456996,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_348,Bacterial ROI data,bacteria_free living,ROI 4,19.29355458,5.748471281,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_349,Bacterial ROI data,bacteria_free living,ROI 4,23.91648621,2.127786031,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_350,Bacterial ROI data,bacteria_free living,ROI 4,13.42263021,3.715867945,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_351,Bacterial ROI data,bacteria_free living,ROI 4,7.344172496,1.177101144,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_367,Bacterial ROI data,bacteria_free living,ROI 5,9.50318836,2.84157476,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_368,Bacterial ROI data,bacteria_free living,ROI 5,4.558947961,1.245322085,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_369,Bacterial ROI data,bacteria_free living,ROI 5,7.21005959,1.709109188,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_370,Bacterial ROI data,bacteria_free living,ROI 5,18.35163758,6.490666029,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_371,Bacterial ROI data,bacteria_free living,ROI 5,16.33700878,1.674063411,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_372,Bacterial ROI data,bacteria_free living,ROI 5,7.648137177,2.086392504,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_373,Bacterial ROI data,bacteria_free living,ROI 5,12.48997109,2.608980428,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_395,Bacterial ROI data,bacteria_free living,ROI 6,5.185943227,1.422115254,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_396,Bacterial ROI data,bacteria_free living,ROI 6,8.774696623,2.752409672,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_397,Bacterial ROI data,bacteria_free living,ROI 6,7.027492307,2.091797996,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_398,Bacterial ROI data,bacteria_free living,ROI 6,34.82832135,0.905879579,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_399,Bacterial ROI data,bacteria_free living,ROI 6,6.027265453,0.98090156,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_400,Bacterial ROI data,bacteria_free living,ROI 6,29.56308524,0.95433703,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_401,Bacterial ROI data,bacteria_free living,ROI 6,11.56372619,3.287032876,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_402,Bacterial ROI data,bacteria_free living,ROI 6,7.159199142,1.02064005,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_423,Bacterial ROI data,bacteria_free living,ROI 7,26.83437527,2.548873949,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_424,Bacterial ROI data,bacteria_free living,ROI 7,19.79705206,2.907683199,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_425,Bacterial ROI data,bacteria_free living,ROI 7,20.6812747,1.291933791,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_426,Bacterial ROI data,bacteria_free living,ROI 7,20.70466565,3.168500484,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_427,Bacterial ROI data,bacteria_free living,ROI 7,6.662309444,1.666443377,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_428,Bacterial ROI data,bacteria_free living,ROI 7,21.43498358,5.561230087,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_444,Bacterial ROI data,bacteria_free living,ROI 8,6.491007161,1.595695514,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_445,Bacterial ROI data,bacteria_free living,ROI 8,13.24246045,3.686795298,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_446,Bacterial ROI data,bacteria_free living,ROI 8,31.66249396,2.347044916,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_447,Bacterial ROI data,bacteria_free living,ROI 8,8.833647563,2.34559799,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_448,Bacterial ROI data,bacteria_free living,ROI 8,15.46051034,5.02535786,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_463,Bacterial ROI data,bacteria_free living,ROI 9,14.02594505,4.485880776,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_464,Bacterial ROI data,bacteria_free living,ROI 9,8.07486721,1.707120786,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_465,Bacterial ROI data,bacteria_free living,ROI 9,8.344171373,1.7883119,high_bacteria_freeliving
+36,PTEN H B LAB  R3,high,Row_466,Bacterial ROI data,bacteria_free living,ROI 9,12.39912384,4.099086012,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_71,Bacterial ROI data,bacteria_free living,fila ROI 1,14.55145615,1.352909131,high_bacteria_freeliving
+38,PTEN H C LAB  R2,high,Row_77,Bacterial ROI data,bacteria_free living,Fila ROI 4,23.57402125,2.366197014,high_bacteria_freeliving
+35,PTEN H B LAB  R2,high,Row_91,Pt_net,Pt,Pt ROI 1,15.15839634,7.380576806,
+35,PTEN H B LAB  R2,high,Row_92,Pt_net,Pt,Pt ROI 1,15.3579233,4.599495835,
+35,PTEN H B LAB  R2,high,Row_93,Pt_net,Pt,Pt ROI 10,14.71586758,6.732344617,
+35,PTEN H B LAB  R2,high,Row_94,Pt_net,Pt,Pt ROI 1,15.46806869,6.906939635,
+35,PTEN H B LAB  R2,high,Row_95,Pt_net,Pt,Pt ROI 2,15.93282167,8.420906164,
+35,PTEN H B LAB  R2,high,Row_96,Pt_net,Pt,Pt ROI 3,12.94862611,3.984921301,
+35,PTEN H B LAB  R2,high,Row_97,Pt_net,Pt,Pt ROI 4,13.21905409,4.081984034,
+33,PTEN H A LAB  R3,high,Row_98,Pt_net,Pt,Pt ROI 1,15.52750896,7.268404169,
+33,PTEN H A LAB  R3,high,Row_99,Pt_net,Pt,Pt ROI 2,17.26885849,5.423982515,
+38,PTEN H C LAB  R2,high,Row_100,Pt_net,Pt,Pt Luke ROI 1,15.88606959,5.727689347,
+38,PTEN H C LAB  R2,high,Row_101,Pt_net,Pt,Pt Zak ROI 1,17.86695477,7.608339242,
+38,PTEN H C LAB  R2,high,Row_102,Pt_net,Pt,Pt ROI 2,19.07303724,9.174009355,
+38,PTEN H C LAB  R2,high,Row_103,Pt_net,Pt,Pt Wes ROI 3,17.04419563,10.11671747,
+36,PTEN H B LAB  R3,high,Row_104,Pt_net,Pt,Pt ROI 1,28.15477976,10.47520738,
+36,PTEN H B LAB  R3,high,Row_105,Pt_net,Pt,Pt Rob ROI 2,14.62458123,8.451169547,
+36,PTEN H B LAB  R3,high,Row_106,Pt_net,Pt,Pt ROI 6,15.32754399,6.03885349,
+36,PTEN H B LAB  R3,high,Row_107,Pt_net,Pt,Pt Bob ROI 1,15.78801419,8.47925738,
+36,PTEN H B LAB  R3,high,Row_108,Pt_net,Pt,Pt ROI 5,22.18443065,9.425698792,
+36,PTEN H B LAB  R3,high,Row_109,Pt_net,Pt,Pt Joe ROI 6,16.96246242,6.546979078,
+36,PTEN H B LAB  R3,high,Row_110,Pt_net,Pt,Pt ROI 1,7.513608434,5.096582845,

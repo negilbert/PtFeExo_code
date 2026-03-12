@@ -1,0 +1,116 @@
+﻿x-axis,Color_cat
+"2-halobenzoate 1,2-dioxygenase (cbdA)",Dioxygenase
+"4-amino-3-hydroxybenzoate 2,3-dioxygenase (ahdA)",Dioxygenase
+Acetone monooxygenase (acmA),Monooxygenase
+Alkane 1-monooxygenase (alkB),Monooxygenase
+Alkanesulfonate monooxygenase,Monooxygenase
+Aniline dioxygenase (atdA),Dioxygenase
+AraC/XylS-like (xylene),Transcriptional Regulator
+"Benzoate 1,2-dioxygenase",Dioxygenase
+Benzoate dioxygenase (bopX),Dioxygenase
+Chlorobenzene dioxygenase (tcbA),Dioxygenase
+Ethylbenzene dehydrogenase (ebdA),Dehydrogenase
+Flavin binding monooxygenases (almA),Monooxygenase
+"Naphthalene 1,2-dioxygenase (doxB)",Dioxygenase
+Naphthalene dioxygenase (nidA),Dioxygenase
+"Ortho-halobenzoate 1,2-dioxygenase (ohbB)",Dioxygenase
+P-hydroxybenzoate hydroxylase (pobA),Hydroxylase
+Phenylacetate degradation (pathway),Full pathway
+Phenylpropionate dioxygenase,Dioxygenase
+Phthalate dioxygenase,Dioxygenase
+Pyrene dioxygenase (pydA),Dioxygenase
+Toluene_monooxygenase,Monooxygenase
+zTransport_benzoate,Transport
+Esterase/lipase estA,Lipase/esterase
+GDSL-like Lipase/Acylhydrolase,Lipase
+Lipase family lipA,Lipase
+Lipase family lipB,Lipase
+Lipase family lipC,Lipase
+Lipase family lipP,Lipase
+Lipase family member N lipN,Lipase
+Lysophospholipase,Phospholipase
+Patatin-like phospholipase,Phospholipase
+Phospholipase/carboxylesterase,Phospholipase/esterase
+Phospholipase/carboxylesterase estB,Phospholipase/esterase
+Triacylglycerol lipase (EC 3.1.1.3),Lipase
+zTransport_lipase,Transport
+ahcY,Cysteine/Methionine metabolism
+CDO,Cysteine/Methionine metabolism
+cysB,Sulfate metabolism
+cysD,Sulfate metabolism
+cysH,Sulfate metabolism
+cysI,Sulfite metabolism
+cysJ,Sulfite metabolism
+cysK,Cysteine/Methionine metabolism
+cysM,Cysteine/Methionine metabolism
+dcm,Cysteine/Methionine metabolism
+dcyD,Cysteine/Methionine metabolism
+dmsB/nrfC,Other organosulfur metabolism
+dmsC,Other organosulfur metabolism
+doxD,Thiosulfate metabolism
+iscS,Cysteine/Methionine metabolism
+mddA,Other organosulfur metabolism
+mdeA,Cysteine/Methionine metabolism
+megL,Cysteine/Methionine metabolism
+metB,Cysteine/Methionine metabolism
+metC,Cysteine/Methionine metabolism
+metE,Cysteine/Methionine metabolism
+metH,Cysteine/Methionine metabolism
+metK,Cysteine/Methionine metabolism
+metY,Cysteine/Methionine metabolism
+msrC,Cysteine/Methionine metabolism
+msuD,Other organosulfur metabolism
+MT Oxidase,Other organosulfur metabolism
+mtnN,Cysteine/Methionine metabolism
+patB/malY,Cysteine/Methionine metabolism
+phs,Thiosulfate metabolism
+psrA,Thiosulfate metabolism
+sat/cysC,Sulfate metabolism
+sir,Sulfite metabolism
+soxA,Thiosulfate metabolism
+soxB,Thiosulfate metabolism
+soxC,Thiosulfate metabolism
+soxX,Thiosulfate metabolism
+soxY,Thiosulfate metabolism
+soxZ,Thiosulfate metabolism
+sqr,Sulfide metabolism
+sseA,Cysteine/Methionine metabolism
+ssuD,Other organosulfur metabolism
+sufS,Cysteine/Methionine metabolism
+tauD,Taurine metabolism
+tauX,Taurine metabolism
+tpa,Taurine metabolism
+tsdA,Thiosulfate metabolism
+xsc,Other organosulfur metabolism
+zTransport_D-methionine,Transport
+zTransport_methionine,Transport
+zTransport_sulfate,Transport
+zTransport_sulfate/thiosulfate,Transport
+zTransport_taurine,Transport
+Pyrimidine-nucleoside phosphorylase (pdp),Pyrimidine
+Uridine phosphorylase (udp),Pyrimidine
+deoA - Thymidine phosphorylase,Pyrimidine
+deoD - 5'-methylthioadenosine phosphorylase,Purine
+5'-nucleotidase (K01081),Purine/Pyrimidine
+deoC - deoxyribose-phosphate aldolase,Purine/Pyrimidine
+"deoB - 	phosphopentomutase",Purine
+deoD/punA - Purine-nucleoside phosphorylase,Purine
+surE - 5'/3'-nucleotidase,Purine/Pyrimidine
+yifH - purine-nucleoside,Purine
+ppnP - purine/pyrimidine-nucleoside phosphorylase,Purine/Pyrimidine
+ushA - 5'-nucleotidase,Purine/Pyrimidine
+Adenine deaminase,Purine
+Adenosine deaminase,Purine
+Cytidine deaminase,Pyrimidine
+xdhD - Hypoxanthine oxidase,Purine
+Xanthine dehydrogenase,Purine
+zTransport_deoxyribonucleoside,Transport
+zTransport_nucleoside,Transport
+"zTransport_adenosine, guanosine, 2'-deoxyguanosine,inosine,xanthosine",Transport
+zTransport_Xanthine uracil ,Transport
+zTransport_cytosine,Transport
+"zTransport_cytosine/purines, uracil, thiamine, allantoin",Transport
+zTransport_adenine,Transport
+"zTransport_cytidine,adenosine,thymidine,inosine,xanthosine",Transport
+"zTransport_cytidine,adenosine,guanosine,thymidine,inosine",Transport
+"zTransport_guanosine,hypoxanthine",Transport
